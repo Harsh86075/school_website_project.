@@ -56,4 +56,4 @@ Password: lib123
 🚀 Deployment Link (Mandatory)
 
 Live Project Link:
-https://harsh86075.github.io/school_website_project/
+ https://harsh86075.github.io/school_website_project./
